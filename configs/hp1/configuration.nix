@@ -35,6 +35,7 @@
     hashedPasswordFile = config.age.secrets."password".path;
     openssh.authorizedKeys.keys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMEX1Ja0Tkcp/bW75Y12iwZKMAo/6VFwkvUJQ24qN4kF koniecznyrad@gmail.com"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE8C1oPjI7uxyyCk8uvJ/rJL5gWS0TRrq66l1Ru7nHI1 pixelverse-windows"
     ];
     extraGroups = [ "wheel" ];
   };
